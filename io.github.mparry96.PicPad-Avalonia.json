@@ -8,11 +8,11 @@
   ],
   "command": "PicPad",
   "finish-args": [
-  "--socket=wayland",
-  "--socket=fallback-x11",
-  "--share=ipc",
-  "--device=dri",
-  "--filesystem=xdg-pictures"
+    "--socket=wayland",
+    "--socket=fallback-x11",
+    "--share=ipc",
+    "--device=dri",
+    "--filesystem=xdg-pictures"
   ],
   "build-options": {
     "append-path": "/usr/lib/sdk/dotnet10/bin",
@@ -50,8 +50,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://github.com/bugaevc/wl-clipboard/archive/refs/tags/v2.2.1.tar.gz",
-          "sha256": "6eb8081207fb5581d1d82c4bcd9587205a31a3d47bea3ebeb7f41aa1143783eb",
+          "url": "https://api.github.com/repos/bugaevc/wl-clipboard/tarball/v2.3.0",
+          "sha256": "5c334854611c774e372af2f2a72a8d17bddeac19d787f64060791efdcc24e9d5",
           "x-checker-data": {
             "type": "github",
             "repo": "bugaevc/wl-clipboard",
