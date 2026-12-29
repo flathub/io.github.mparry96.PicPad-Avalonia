@@ -151,20 +151,20 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.app.ref/8.0.31/microsoft.aspnetcore.app.ref.8.0.31.nupkg",
-        "sha512": "d9f3f34ed187d5ea93380dd3d802534caa6b9bc90d830a5d9ae20c0da30fc26bd951d07f91d04c39eec84bbe18cd656384fa47357da01b9925c46f85c9ffff60",
+        "url": "https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.app.ref/8.0.34/microsoft.aspnetcore.app.ref.8.0.34.nupkg",
+        "sha512": "53cadad68fe2f927dbdd0177d3f7f930a7dced45729a692151debb503c5dc7672a65d32b5f898a4bba27831de66d1426957d58367c94696f483ad8defd84ee9b",
         "dest": "nuget-sources",
-        "dest-filename": "microsoft.aspnetcore.app.ref.8.0.31.nupkg",
+        "dest-filename": "microsoft.aspnetcore.app.ref.8.0.34.nupkg",
         "only-arches": [
             "x86_64"
         ]
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.app.runtime.linux-x64/8.0.31/microsoft.aspnetcore.app.runtime.linux-x64.8.0.31.nupkg",
-        "sha512": "749ce986a3fcf27f7e2f0cc360b294e71dc977380f22ee3b838595e5e19377f1fa65f73d9a56f5ff9f1acc68d4ad35f7dfe48b16d0b31a6d1f99df8a9e588fd6",
+        "url": "https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.app.runtime.linux-x64/8.0.34/microsoft.aspnetcore.app.runtime.linux-x64.8.0.34.nupkg",
+        "sha512": "5c0262d1b3d35280d66cb43bc61268428fedf43033e53771989e4812f8c5db652730e46fd3de5067e5d60b181a273f857270e60ca52382fbcb2481a692cd2f77",
         "dest": "nuget-sources",
-        "dest-filename": "microsoft.aspnetcore.app.runtime.linux-x64.8.0.31.nupkg",
+        "dest-filename": "microsoft.aspnetcore.app.runtime.linux-x64.8.0.34.nupkg",
         "only-arches": [
             "x86_64"
         ]
@@ -201,30 +201,30 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.host.linux-x64/8.0.31/microsoft.netcore.app.host.linux-x64.8.0.31.nupkg",
-        "sha512": "3fd360aa432a402113702ee451481258ae358a43130ba7f3767f56dc7d50a4ef378553f54beca3a04b282ac64c979f8b9a80e565057588c4f2004e05aeaf72e9",
+        "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.host.linux-x64/8.0.34/microsoft.netcore.app.host.linux-x64.8.0.34.nupkg",
+        "sha512": "e4a598b26b2cd0ca1fdf4b238c288dacdf2d28ceb5f9a494d10b7e9d067d6ba5b84caca64cea213bcd8df2f3dac0ca0a3211161dedf60a89c8c214f610ef3df9",
         "dest": "nuget-sources",
-        "dest-filename": "microsoft.netcore.app.host.linux-x64.8.0.31.nupkg",
+        "dest-filename": "microsoft.netcore.app.host.linux-x64.8.0.34.nupkg",
         "only-arches": [
             "x86_64"
         ]
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.ref/8.0.31/microsoft.netcore.app.ref.8.0.31.nupkg",
-        "sha512": "fe544b1d8235ba74f25859886c682faaa88f10a1f5f42c3ade9b3943ead0775667745a6dde1e3b9a915a9c290587e84efd093078464d1c44319608746667bf26",
+        "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.ref/8.0.34/microsoft.netcore.app.ref.8.0.34.nupkg",
+        "sha512": "40ba6ce3628f373285d413ea5c32660ac52522641bbd73ace09f5968a24f00e19a1f726cd0c09a967ab6d771eef77fa67a2888bb51a76a37c325bf4460e90166",
         "dest": "nuget-sources",
-        "dest-filename": "microsoft.netcore.app.ref.8.0.31.nupkg",
+        "dest-filename": "microsoft.netcore.app.ref.8.0.34.nupkg",
         "only-arches": [
             "x86_64"
         ]
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.runtime.linux-x64/8.0.31/microsoft.netcore.app.runtime.linux-x64.8.0.31.nupkg",
-        "sha512": "c7cfba2898d19040e6856781cc403bc112d2d33e019f8bafb13b3c5d9e8470b5826e91ded9ecea73cca3dbcacb93701b4daa0021a61e077e7ac7a93d1774a2f2",
+        "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.runtime.linux-x64/8.0.34/microsoft.netcore.app.runtime.linux-x64.8.0.34.nupkg",
+        "sha512": "7ea07510ccf27413ef77ed72925b3103fe68ff64d794e4278c5a32d473236139574f8d9effc7a3d39fcee2f1cab542cce8d6623389a3d0deff2820e8148dc210",
         "dest": "nuget-sources",
-        "dest-filename": "microsoft.netcore.app.runtime.linux-x64.8.0.31.nupkg",
+        "dest-filename": "microsoft.netcore.app.runtime.linux-x64.8.0.34.nupkg",
         "only-arches": [
             "x86_64"
         ]
